@@ -1,0 +1,9 @@
+# History of Games API Documentation
+## Introduction
+ -> The History of Games API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). Our API has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes and authentication.
+The use of this API is to retrieve history of games played during the day at specific casino.
+
+what is Stripe; what's this API all about; use this API for... finance management of online stores
+## How to connect to the Stripe API
+ ... To connect to Stripe API, you need to use the https://api.stripe.com base URL
+You also need to register for an account on stripe.com, to be able to get full access.
