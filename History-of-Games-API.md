@@ -4,11 +4,11 @@
 
 The use of this API is to retrieve history of games played during the day at a specific casino.
 API provides basic information about:
-* Played games
-* Tables
-* Dealers
-* Players
-* Bets
+* played games
+* tables
+* dealers
+* players
+* bets
 
 The History of Games API doesn’t support bulk updates. You can work on only one object per request.
 
