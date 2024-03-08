@@ -14,4 +14,4 @@ The History of Games API doesn’t support bulk updates. You can work on only on
 
 ## How to connect to the History of Games API
 To connect to History of Games API, you need to use the https://api.hog.com base URL
-You also need to register for an account on stripe.com, to be able to get full access.
+You also need to register for an account on mycasino.com, to be able to get full access.
