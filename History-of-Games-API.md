@@ -82,7 +82,10 @@ Example of query:
 #### Returns
 
 Returns a history of games for the casino that is requested by it is ID and specific date.
-Response has JSON format:
+Response has JSON format.
+Responses will return standart codes.
+
+`Response Code 200: OK`
 
 `{
   "Casino": {
