@@ -23,7 +23,7 @@ The History of Games API uses API keys to authenticate requests. The secret ID c
 Test mode secret keys have the prefix skey_test_ and live mode secret keys have the prefix skey_live_
 
 An example of how bearer token looks like: `{{secret_key}}`
-variable: secret_key: `sk_test_544s1eqFs0PYSzvDAe6NSpd5TAbRjjxtrv43ldgZJUStnW1040ErLTKq`
+variable: `secret_key: sk_test_544s1eqFs0PYSzvDAe6NSpd5TAbRjjxtrv43ldgZJUStnW1040ErLTKq`
 
 ## Errors
 
@@ -75,19 +75,12 @@ Example of query:
 `--header 'livemode: true' \`
 `--header 'date: 2024-02-28T00:00:00Z'`
 
+#### Returns
+
+Returns a history of games for the casino that is requested by it is ID.
 
 
 
-
-
-
-
-This request retrieve You can retrieve it to see the balance currently on your Stripe account.
-
-You can also retrieve the balance history, which contains a list of [transactions](https://docs.stripe.com/reporting/balance-transaction-types) that contributed to the balance (charges, payouts, and so forth).
-
-The available and pending amounts for each currency are broken down further by payment source types.
-https://api.hog.com/v1/casino/1254
 
 
 
