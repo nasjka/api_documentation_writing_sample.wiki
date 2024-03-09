@@ -33,12 +33,52 @@ The History of Games API uses conventional HTTP response codes to indicate the s
 
 ### Casino Object:
 
+#### Method `GET`
+
 #### Endpoint: 
 `GET v1/casino_history/`
 This is an object representing your Casino information (. To retrieve information about history of games you should specify Casino ID as a URL parameter.
-Example: `https://api.hog.com/v1/casino/1254`
+Example: `https://api.hog.com/v1/casino_history/1254`
+
+#### Headers's Attributes:
+`livemode`: type boolean
+Has the value `true` if the object exists in live mode or the value `false` if the object exists in test mode.
+
+`date` : type date
+Specify the day which you want to retreive the history of games
+Example: `2024-02-28T00:00:00Z`
+
+Example of query:
+`curl --location 'https://api.hog.com/v1/casino_history/1254' \
+--header 'livemode: true' \
+--header 'date: 2024-02-28T00:00:00Z'`
 
 #### Parameters:
+There are not mandatory parameters if you want to retrieve all data for specific casino
+
+Optional parameters:
+
+`tables` : type Integer
+Filter out table by it is ID
+
+`dealers`: type String
+Filter out dealer by Full Name
+
+`players` : type String
+Filter out player by it is Full Name
+
+`bets` : type Numeric
+Filter out bets by an amount
+
+Example of query:
+`curl --location 'https://api.hog.com/v1/casino_history/1254?dealers=John%20Smith' \`
+`--header 'livemode: true' \`
+`--header 'date: 2024-02-28T00:00:00Z'`
+
+
+
+
+
 
 
 
