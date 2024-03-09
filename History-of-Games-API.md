@@ -45,6 +45,7 @@ Example: `https://api.hog.com/v1/casino_history/1254`
 Has the value `true` if the object exists in live mode or the value `false` if the object exists in test mode.
 
 `date` : type date
+It is mandatory header's attribute
 Specify the day which you want to retreive the history of games
 Example: `2024-02-28T00:00:00Z`
 
