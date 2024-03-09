@@ -47,6 +47,7 @@ Has the value `true` if the object exists in live mode or the value `false` if t
 `date` : type date
 It is mandatory header's attribute
 Specify the day which you want to retreive the history of games
+
 Example: `2024-02-28T00:00:00Z`
 
 Example of query:
