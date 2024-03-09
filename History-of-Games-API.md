@@ -58,26 +58,81 @@ There are not mandatory parameters if you want to retrieve all data for specific
 
 Optional parameters:
 
-`tables` : type Integer
+`table` : type Integer
+
 Filter out table by it is ID
 
-`dealers`: type String
+`dealer`: type String
+
 Filter out dealer by Full Name
 
-`players` : type String
+`player` : type String
+
 Filter out player by it is Full Name
 
 `bets` : type Numeric
+
 Filter out bets by an amount
 
 Example of query:
-`curl --location 'https://api.hog.com/v1/casino_history/1254?dealers=John%20Smith' \`
+`curl --location 'https://api.hog.com/v1/casino_history/1254?dealer=John%20Smith' \`
 `--header 'livemode: true' \`
 `--header 'date: 2024-02-28T00:00:00Z'`
 
 #### Returns
 
 Returns a history of games for the casino that is requested by it is ID.
+Response has JSON format:
+
+`{
+  "Casino": {
+    "id": "12345",
+    "object": "casino",
+    "date": "2024-02-28T00:00:00Z",
+    "total_games": "1",
+    "total_bets_amount": "450",
+    "games": [
+      {
+        "gameCode": "416",
+        "gameName": "Wheel",
+        "status": "played",
+        "tables": [
+          {
+            "table": "23",
+            "players": [
+              {
+                "player1": {
+                  "player": "John Smith",
+                  "playerID": "2345",
+                  "name": "John",
+                  "surname": "Smith",
+                  "sex": "male",
+                  "age": "33",
+                  "country": "UK",
+                  "bets": [
+                    {
+                      "amount": "450"
+                    }
+                  ],
+                  "dealers": [
+                    {
+                      "dealer": "Lisa White",
+                      "dealerID": "345",
+                      "name": "Lisa",
+                      "surname": "White",
+                      "sex": "female",
+                      "age": "45"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}`
 
 
 
